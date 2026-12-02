@@ -1,6 +1,6 @@
 # Maintainer: hzmi <contact@hzmi.xyz>
 pkgname=strait-bin
-pkgver=1.6.0
+pkgver=1.6.1
 pkgrel=1
 pkgdesc="A virtual service between Kubernetes clusters at different sites"
 arch=('x86_64' 'aarch64')
@@ -11,8 +11,8 @@ conflicts=('strait')
 options=('!strip' '!debug')
 source_x86_64=("https://github.com/takodotid/strait/releases/download/v${pkgver}/strait_v${pkgver}_linux_amd64.tar.gz")
 source_aarch64=("https://github.com/takodotid/strait/releases/download/v${pkgver}/strait_v${pkgver}_linux_arm64.tar.gz")
-sha256sums_x86_64=('b31e8f170947272808c11f29cd9c138b2d431659b9aa3bf75d34f2f363454981')
-sha256sums_aarch64=('b31b94eeb1aced90b4a2232cd6f8e1708a7db4c79e989ff5c3bc0daeb17e7d00')
+sha256sums_x86_64=('d34cc1307c85819e61e79db0d9aee347031831d5fdffdf2da40239cec6da4ffc')
+sha256sums_aarch64=('cda23adbe78f2778ea4f4626694517ca9707d3875a7e8a5a0caf064233186d7f')
 
 package() {
   cd strait_v"${pkgver}"_linux_*/
